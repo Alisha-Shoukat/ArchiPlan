@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#070b14;color:#cbd5e1;margin:0}
+.glass{background:rgba(15,23,42,.62);backdrop-filter:blur(14px);border:1px solid rgba(125,211,252,.14);border-radius:10px}
+.inp{background:#0b1222;border:1px solid #1e2c47;border-radius:6px;padding:4px 8px;width:100%;color:#e2e8f0}
+.btn{background:#12203a;border:1px solid #24385c;border-radius:6px;padding:4px 10px;font-size:13px}
+.btn:hover,.on{background:#0e7490;border-color:#22d3ee;color:#fff}
+:focus-visible{outline:2px solid #22d3ee}
