@@ -1,0 +1,12 @@
+import express from 'express';
+import connectDB from './config/db.js';
+import authRoutes from './routes/authRoutes.js';
+import planRoutes from './routes/planRoutes.js';
+import errors from './middleware/errorMiddleware.js';
+if (!process.env.JWT_SECRET) throw new Error('JWT_SECRET is missing from server/.env');
+const app = express().use(express.json({ limit: '1mb' }));
+app.use('/api/auth', authRoutes);
+app.use('/api/plans', planRoutes);
+app.use(errors);
+await connectDB();
+app.listen(process.env.PORT || 5000, () => console.log('API ready'));

@@ -1,1 +1,1 @@
-{"name":"archiplan-3d-pro","private":true,"scripts":{"server":"npm --prefix server start","client":"npm --prefix client run dev","install:all":"npm --prefix server i && npm --prefix client i"}}
+{"name":"archiplan","private":true,"scripts":{"setup":"npm i && npm i --prefix server && npm i --prefix client","dev":"concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\""},"devDependencies":{"concurrently":"^9.1.0"}}
